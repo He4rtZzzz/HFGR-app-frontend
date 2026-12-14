@@ -28,4 +28,4 @@ npm test
 npm run build
 ```
 
-Los videos, anotaciones, base de datos y modelos son datos locales y no forman parte de este repositorio. La vista experimental no valida el modelo ni persiste hallazgos.
+Los videos, anotaciones, base de datos y modelos son datos locales y no forman parte de este repositorio. La opción de análisis y guardado registra hallazgos del video defectuoso; en Revisiones se muestra la evidencia con su caja y se permite registrar una decisión humana.
